@@ -1,0 +1,20 @@
+{
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.17.0",
+      "rev": "f3dae6e6ee381f25eb6a246f7da9b85c91a68219"
+    }
+  },
+  "lib/pyth-sdk-solidity": {
+    "tag": {
+      "name": "v2.2.0",
+      "rev": "11d6bcfc2e56885535a9a8e3c8417847cb20be14"
+    }
+  },
+  "lib/solady": {
+    "tag": {
+      "name": "v0.1.27",
+      "rev": "ca783f241435e5c4662b0175a1fae58f8cf7e3c5"
+    }
+  }
+}
